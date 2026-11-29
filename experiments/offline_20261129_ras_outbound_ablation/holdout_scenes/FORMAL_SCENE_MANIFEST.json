@@ -1,0 +1,272 @@
+{
+  "schema": "nso.ras_outbound_ablation_fixed_scene_manifest_v1",
+  "admission_actor_calls": 0,
+  "paid_actions_during_scene_selection": 0,
+  "budget_paid_actions": 192,
+  "registered_distinct_start_count": 4,
+  "unseen_native_scan_count": 0,
+  "independent_unit": "The two distinct scanned floors are floor-level units. Starts from the same floor are dependent.",
+  "selection_scope": "Prerecorded source provenance + original geometry/cold-sensor admission only, no policy outputs consulted.",
+  "candidates": {
+    "habitat_skokloster": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "dominant_upward_area_bin_has_no_inherited_body_obstacle_and_floor_support",
+      "preflight_sha256": "86b3153c804d99dd57d4fc9c341a2ed19c4581ae5d4369c4947de4b52768e943"
+    },
+    "mp3d_habitat_example": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "main_component_or_multiple_room_requirement_failed",
+      "preflight_sha256": "bb925c3173648ae13ee5643538d7bd41cbb2746d874ac193d5bb34b819baab38"
+    },
+    "scenenn_015": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "main_component_or_multiple_room_requirement_failed",
+      "preflight_sha256": "1e1d7c275dc1843fd00d50253e12e244c7652855d7fc46e82b7d5b5c09872afd"
+    },
+    "scenenn_217": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "main_component_or_multiple_room_requirement_failed",
+      "preflight_sha256": "20bed4ba9f93929b342abbf8bdacb7a8dac60a71c7ddb0e64d5c4cdbf3ec85d7"
+    },
+    "scenenn_030": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "main_component_or_multiple_room_requirement_failed",
+      "preflight_sha256": "45b33e9eeee00c13a8aa6593dd1986e6e7eb5c87d4011d4740e008d7750e8648"
+    },
+    "scenenn_061": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "main_component_or_multiple_room_requirement_failed",
+      "preflight_sha256": "93e4a88a9f81690184e56571dd5a893fc436d7858ecff16393e0862250da4c01"
+    },
+    "bundlefusion_apt0": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "public source download incomplete at registration; geometry unassessed",
+      "preflight_sha256": "4bbf595426cde61aa9b98fc553e4f327f1e4177c3001a5951af15a713dab127c"
+    },
+    "bundlefusion_apt1": {
+      "eligible": false,
+      "fallback": false,
+      "reason": "public source download incomplete at registration; geometry unassessed",
+      "preflight_sha256": "7885b6570264d2c8a7e98f1817ad18fc7d02a09602dfc270cf8d36d0ec51e80c"
+    },
+    "replica_apartment1": {
+      "eligible": true,
+      "fallback": true,
+      "reason": null,
+      "preflight_sha256": "555d5f251ee3d7e9958972f8d856a13d4c509d5d75a6fcd8fb005ee225c4c238"
+    },
+    "hm3d_00770": {
+      "eligible": true,
+      "fallback": true,
+      "reason": null,
+      "preflight_sha256": "2c189f31f7c295fb9e8f15ae8a6a09863e34988ed8194dcb0187a1ffd2c2b4ca"
+    }
+  },
+  "floors": [
+    {
+      "id": "replica_apartment1",
+      "admitted_source_bytes_sha256": "c0b1314d1b948170e4110d1cf1a001c54ef02788092d49586ad73591b871785e",
+      "prior_source_role": "already evaluated and used in simulator geometry diagnostics; new-start fallback only",
+      "asset_source_url": "https://huggingface.co/datasets/ai-habitat/habitat_test_scenes/tree/910c783fb954da8497ea5f811b843a76590ddddc",
+      "source_revision": "910c783fb954da8497ea5f811b843a76590ddddc",
+      "license": "https://huggingface.co/datasets/ai-habitat/habitat_test_scenes/blob/910c783fb954da8497ea5f811b843a76590ddddc/README.md",
+      "source_axis": "Z",
+      "fresh_independent_floor": false,
+      "strict_admission": {
+        "path": "source_preflights/replica_apartment1.json",
+        "sha256": "555d5f251ee3d7e9958972f8d856a13d4c509d5d75a6fcd8fb005ee225c4c238"
+      },
+      "fixed_formal_motion": {
+        "path": "motion_receipts/replica_apartment1.json",
+        "sha256": "77ec22f612ec9610520678ac04602434f863bbfc0a3d2c44fc9afde0ece6bf52"
+      },
+      "strict_room_cores": [
+        97,
+        37,
+        19
+      ],
+      "start_swept_separation_m": 5.6000000000000005,
+      "common_evaluator_mask_within_floor": true,
+      "starts": [
+        {
+          "layout": "ras29_replica_apartment1_s1",
+          "anchor": [
+            38,
+            15,
+            2
+          ],
+          "seed": 20261129541,
+          "reachable_centres": 1058,
+          "initial_packet_sha256": "e940ece9073670957b178485e76d8fedde7420d4e90324c7d701fe312efb4c25",
+          "initial_owner_sha256": "c15a958bf2806ac93920a2a2b014d7fbc81e9dfd5f20eef74175eee08928e2d1",
+          "initial_packet_files": [
+            {
+              "path": "prepared/ras29_replica_apartment1_s1/initial_frame.npz",
+              "sha256": "8f006d63cd1f5ae34a1a93a95fc53a5a0c64b21c038d03bda881bb34e9c2eaa7"
+            },
+            {
+              "path": "prepared/ras29_replica_apartment1_s1/initial_scan.npz",
+              "sha256": "ce727fb27d540e97912c3a3ab05910c85dca61bdd82aa508e53b9c4c7245a9bc"
+            }
+          ],
+          "initial_unknown_reachable_cells": 474,
+          "evaluator_mask": {
+            "path": "evaluator_references/ras29_replica_apartment1_s1/evaluator_truth.npz",
+            "sha256": "3981c64e661e938331f64324501afc625c257df1efc276b4ddb8a8e16bd431bc"
+          },
+          "reference_points": {
+            "path": "evaluator_references/ras29_replica_apartment1_s1/fixed_reference.npz",
+            "sha256": "3a2446b3bc280023edb6d63faf89fa6b602aabaa32119e6e48fce0322f959365"
+          },
+          "scene_role": "new_starts_on_previously_used_scan"
+        },
+        {
+          "layout": "ras29_replica_apartment1_s2",
+          "anchor": [
+            32,
+            35,
+            3
+          ],
+          "seed": 20261129542,
+          "reachable_centres": 1058,
+          "initial_packet_sha256": "f4266e04bbb12774caec182594582051e0bd518c982ddf4a5891db8e92ec8e55",
+          "initial_owner_sha256": "c15a958bf2806ac93920a2a2b014d7fbc81e9dfd5f20eef74175eee08928e2d1",
+          "initial_packet_files": [
+            {
+              "path": "prepared/ras29_replica_apartment1_s2/initial_frame.npz",
+              "sha256": "3447aacb8231998d0c25f4a07e16c9d3bbaec074effb6d11a049166ec04a58e9"
+            },
+            {
+              "path": "prepared/ras29_replica_apartment1_s2/initial_scan.npz",
+              "sha256": "d37ac8230fa656828a8d77fe8401070e9bceb8dedc9ee65979881918f783ca71"
+            }
+          ],
+          "initial_unknown_reachable_cells": 702,
+          "evaluator_mask": {
+            "path": "evaluator_references/ras29_replica_apartment1_s2/evaluator_truth.npz",
+            "sha256": "3981c64e661e938331f64324501afc625c257df1efc276b4ddb8a8e16bd431bc"
+          },
+          "reference_points": {
+            "path": "evaluator_references/ras29_replica_apartment1_s2/fixed_reference.npz",
+            "sha256": "3a2446b3bc280023edb6d63faf89fa6b602aabaa32119e6e48fce0322f959365"
+          },
+          "scene_role": "new_starts_on_previously_used_scan"
+        }
+      ]
+    },
+    {
+      "id": "hm3d_00770",
+      "admitted_source_bytes_sha256": "9c78e2f3f4e993baaaf3dd76a9ac123ef6e3d26082e7f7e80bee5639bad3430d",
+      "prior_source_role": "already examined deeply in V1–V4 and used for method-development gate; new-start fallback only",
+      "asset_source_url": "https://github.com/matterport/habitat-matterport-3dresearch",
+      "source_revision": "9b74d5aa58e371c9bc16b2ccb64748cddf9bf1c6",
+      "license": "https://matterport.com/legal/matterport-end-user-license-agreement-academic-use-model-data",
+      "source_axis": "Z",
+      "fresh_independent_floor": false,
+      "strict_admission": {
+        "path": "source_preflights/hm3d_00770.json",
+        "sha256": "2c189f31f7c295fb9e8f15ae8a6a09863e34988ed8194dcb0187a1ffd2c2b4ca"
+      },
+      "fixed_formal_motion": {
+        "path": "motion_receipts/hm3d_00770.json",
+        "sha256": "274c80be8c0e5329e397d73814c878cb2771725016f879b38d1ab56ecbb01992"
+      },
+      "strict_room_cores": [
+        262,
+        192,
+        59,
+        38,
+        22
+      ],
+      "start_swept_separation_m": 23.200000000000003,
+      "common_evaluator_mask_within_floor": true,
+      "starts": [
+        {
+          "layout": "ras29_hm3d_00770_s1",
+          "anchor": [
+            42,
+            19,
+            0
+          ],
+          "seed": 20261129551,
+          "reachable_centres": 5153,
+          "initial_packet_sha256": "5bde8041231f2ddf6210a9c2189f78a7ab43d71daad26ac3d2c106b3c4f5ca77",
+          "initial_owner_sha256": "c15a958bf2806ac93920a2a2b014d7fbc81e9dfd5f20eef74175eee08928e2d1",
+          "initial_packet_files": [
+            {
+              "path": "prepared/ras29_hm3d_00770_s1/initial_frame.npz",
+              "sha256": "af42589cf7395b1f92a5bba108f17ecaf6532bd9f23c74a2adf44423e936baf1"
+            },
+            {
+              "path": "prepared/ras29_hm3d_00770_s1/initial_scan.npz",
+              "sha256": "2cd607c58665b1b76f406bc3e5cb2fc795e0dc5d8e695b8ae17f953c8a6b056d"
+            }
+          ],
+          "initial_unknown_reachable_cells": 4673,
+          "evaluator_mask": {
+            "path": "evaluator_references/ras29_hm3d_00770_s1/evaluator_truth.npz",
+            "sha256": "3df0ac32cef82ba2c9081aeebcf624db6f17dd6d264116814256c4459559b002"
+          },
+          "reference_points": {
+            "path": "evaluator_references/ras29_hm3d_00770_s1/fixed_reference.npz",
+            "sha256": "7b31e4945ea5a3b137cf509768a39ab373eb796191afff9824d7bfb266f78ba6"
+          },
+          "scene_role": "new_starts_on_previously_used_scan"
+        },
+        {
+          "layout": "ras29_hm3d_00770_s2",
+          "anchor": [
+            43,
+            38,
+            0
+          ],
+          "seed": 20261129552,
+          "reachable_centres": 5153,
+          "initial_packet_sha256": "7f5aa86f3df92c605b4db0a4ef3be532b3a19d9e68082257c950ddaaa494d0cc",
+          "initial_owner_sha256": "c15a958bf2806ac93920a2a2b014d7fbc81e9dfd5f20eef74175eee08928e2d1",
+          "initial_packet_files": [
+            {
+              "path": "prepared/ras29_hm3d_00770_s2/initial_frame.npz",
+              "sha256": "ce99e63d0f8430aa6db564e9f71b2e9c9dbc9557a4dbb9edcb11e17a78e718f2"
+            },
+            {
+              "path": "prepared/ras29_hm3d_00770_s2/initial_scan.npz",
+              "sha256": "29b3d1f9cf7548a99adc8e060592fa7988fe6b1801ab243b7775f59e0616a9a1"
+            }
+          ],
+          "initial_unknown_reachable_cells": 5011,
+          "evaluator_mask": {
+            "path": "evaluator_references/ras29_hm3d_00770_s2/evaluator_truth.npz",
+            "sha256": "3df0ac32cef82ba2c9081aeebcf624db6f17dd6d264116814256c4459559b002"
+          },
+          "reference_points": {
+            "path": "evaluator_references/ras29_hm3d_00770_s2/fixed_reference.npz",
+            "sha256": "7b31e4945ea5a3b137cf509768a39ab373eb796191afff9824d7bfb266f78ba6"
+          },
+          "scene_role": "new_starts_on_previously_used_scan"
+        }
+      ]
+    }
+  ],
+  "frozen_inputs": {
+    "preregistration": {
+      "path": "STARTS.json",
+      "sha256": "9e8d64be5d695d188e0633ee45e84f9a5d5da13ef4694c4071b04939ceb6b8f9"
+    },
+    "actor_freeze": {
+      "path": "actor_freeze_holdout.json",
+      "sha256": "952df31c72246371d789324d0e44da89f739b83f60669da9cd2390670dab4e4d"
+    },
+    "evaluator_freeze": {
+      "path": "evaluator_freeze_holdout.json",
+      "sha256": "da7c011d1b90332a0c8e641d9151bab9f90b744a08100159f5c05d620bfd77a6"
+    }
+  }
+}
