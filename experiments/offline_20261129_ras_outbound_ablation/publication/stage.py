@@ -48,9 +48,12 @@ def inputs():
 
 
 def result_files(seals):
-    files = {Path("REVIEW_ZH.md"), Path("evaluate.py"), Path("figures.py")}
-    for pattern in ("figures/*.pdf", "figures/*.png", "figures/*.json", "publication/preregistration_receipt.json",
-                    "validation/*IDENTITY*.json", "results/*/*.csv", "results/*/*.json"):
+    files = {Path("REVIEW_ZH.md"), Path("REVIEW_ZH.pdf"), Path("evaluate.py"), Path("figures.py"), Path("directional_witness.py"),
+             Path("publication/render_review.py")}
+    for pattern in ("results/figures/*.pdf", "results/figures/*.png", "results/figures/*.json", "publication/preregistration_receipt.json",
+                    "validation/*IDENTITY*.json", "validation/CLOSED_LOOP*.json", "validation/EXECUTION_BINDING.json",
+                    "validation/check_closed_loop.py",
+                    "results/directional_depth_*.json", "results/*/*.csv", "results/*/*.json"):
         files.update(path.relative_to(ROOT) for path in ROOT.glob(pattern))
     for cohort, seal in seals.items():
         receipt_file = Path("execution") / cohort / "phase_receipt.json"
