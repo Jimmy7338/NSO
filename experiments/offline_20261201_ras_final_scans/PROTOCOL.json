@@ -1,0 +1,45 @@
+{
+  "schema": "nso_ras_final_scanned_scoring_comparison_v1",
+  "repository": "Jimmy7338/NSO",
+  "branch": "codex/robot-evidence-20261104",
+  "base_commit": "f6185034b4df71d5baf83ab515ffc70eeb8886c3",
+  "budget": 192,
+  "capture_paid": [
+    0,
+    48,
+    96,
+    144,
+    192
+  ],
+  "main_paid": 96,
+  "study_started_utc": "2026-12-01T04:03:17Z",
+  "hard_deadline_utc": "2026-12-03T04:03:17Z",
+  "hard_deadline_asia_shanghai": "2026-12-03T12:03:17+08:00",
+  "target_scanned_floors": 4,
+  "starts_per_floor": 2,
+  "arms": {
+    "A": "Deduplicated whole-outbound observed unknown-space gain.",
+    "B": "The A estimate plus the frozen published TSDF reconstruction-gain port.",
+    "C": "The A estimate plus the inherited measured-surface reobservation gain."
+  },
+  "comparisons": [
+    "C-B",
+    "B-A",
+    "C-A"
+  ],
+  "local_auxiliary_weights": {
+    "unknown_weight": 0.25,
+    "action_cost": 0.2
+  },
+  "local_route_invariants": {
+    "max_extra_outbound_actions": 8,
+    "min_unknown_union_ratio": 0.95,
+    "azimuth_bins": 8,
+    "score_equality_tolerance": 1e-09
+  },
+  "site_selection": "Register all eligible available floors up to four with two geometry-selected starts each. Use the fixed publisher source order within each geometry eligibility tier. First use the inherited multi-room tier. If fewer than four are eligible, use an unseen compact scan reserve with at least 8 m2 in one exact swept connected component, two supported 0.20 m-radius starts at least 3 m apart along that graph and at least 50% depth returns in each initial camera frame. Prefer different room cores where available and document whether compact or multi-room. When fewer than four qualify after both inherited tiers, apply the same 8 m2, 3 m separation and 50% depth requirements using the unchanged execution-time V2 swept connectivity for remaining sources. Keep every earlier ineligible admission result and label the V2 admission tier. An old development or validation floor cannot be substituted. Freeze sources, exclusions, starts, seeds, initial camera packets, independent masks and the primary measurement time before starting an actor on any of these floors.",
+  "candidate_contract": "A, B and C retain the same observed-state candidate generator, regional and native eligibility, action set and prices, local S refinement, sensor model, TSDF fusion, motion backend and return rule. The active global rank is exactly the registered gain: coverage, coverage plus TSDF gain, or coverage plus measured-surface gain. Do not add legacy region/entrance/frontier shaping, repeat or travel penalties, or generic object-aperture rewards to that rank. Keep the inherited tie rules and native nonpositive-gain fallback; costs remain charged by the common execution budget. All three disable active ground reacquisition. Source and port differences are frozen with the same-state scoring receipt.",
+  "execution_contract": "Use archived failed trajectories to diagnose execution before formal runs. Where a correction is justified, validate on development scenes, serialize code identity and evidence, and freeze that same execution version for every formal arm. Record all scientific stops, technical interruptions, contacts and returns without changing the roster or coefficients.",
+  "evaluation": "Primary fixed-clock metrics are measured whole-scene surface F1 at the inherited 5 cm tolerance and the proportion of independently reachable free space observed correctly at 96 paid actions. Measure after action 96 using its native checkpoint. Every registered episode has an explicit p96 availability or missing reason. Aggregate within-floor paired differences only over common starts per contrast and report denominators. Include terminal paid count, terminal reason, exact-pose return and simulated collisions.",
+  "cutoff": "No attempt starts after the deadline. Terminate unfinished workers at cutoff and preserve their available paid checkpoints and intermediate artifacts. Record queued runs as not started. If all registered attempts stop earlier, retain all outcomes and close the study. Do not change weights, replace floors, extend the deadline or rerun scientific outcomes."
+}

@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "category": "reporting_only_correction",
+  "root_cause": "Flattening return checkpoint availability into return_status overwrote native verified_return with captured.",
+  "new_attempts_or_changes_to_native_runtime": 0,
+  "native_phase_receipt_sha256": "5d6fa415210251ac813623d38c9d7ab58391a5e6185e46c694247aaa048b6331",
+  "execution_freeze_sha256": "4313c0eb8c801a079433f6793db59c54f3d4d57f0db987c11739e23c628bd9e6",
+  "original_frozen_evaluator": {
+    "path": "/home/ouc/nso_robot/analyses/ras_tare_repeat_20261201/evaluate_repeat.py",
+    "sha256": "7ce5322c33eb175ddfb4bc0ebcb917dd95f515016e5db5140a6fc96be468d238"
+  },
+  "corrected_analysis_evaluator": {
+    "path": "/home/ouc/nso_robot/analyses/ras_tare_repeat_20261201/evaluate_repeat_corrected.py",
+    "sha256": "7eb003d08b0f7d9355f22bea88d2badb4c7d3481e513e5c7c0744183f4f83438"
+  },
+  "original_tables_preserved_locally": "/home/ouc/nso_robot/analyses/ras_tare_repeat_20261201/results/formal",
+  "authoritative_tables": "/home/ouc/nso_robot/analyses/ras_tare_repeat_20261201/results/corrected",
+  "corrected_fields": {
+    "episode_return_status": "Native exact terminal pose after departure",
+    "checkpoint_states": "Dedicated paid_96_measurement_status, terminal_measurement_status and return_measurement_status columns",
+    "floor_verified_return_counts": "Restored from per-run verdict",
+    "summary_seeded_exact_returns": {
+      "before": 0,
+      "after": 20
+    },
+    "failure_events_removed": {
+      "falsely_missing_return_rows": 28,
+      "all_non_return_rows_preserved": true
+    }
+  },
+  "all_p96_computations_unchanged": true,
+  "unchanged_derived_files_sha256": {
+    "checkpoints.csv": "26f81d8623f71e367e22cd8564a9acd0cb652fe84f0a107e388f5a68bb05cd53",
+    "coverage.csv": "92d151c3079a4579060501f5dd783ff6ca96e8a75e42b98aa7403d5e077d5fb2",
+    "pairs.csv": "71615e8997f28b132d9a43aee399ce20452876e49dfc72b1b2b32e5be00962ea",
+    "seed_blocks.csv": "863d5f6d96b27ea97796180dedaa0b38a37df5905d7398e49415742f4e964fc2",
+    "transport_audit.json": "2d1be2faa97552abaf3c8294a0714a15907a7fee4d5d4271db13d3d68153e3ec",
+    "log_index.csv": "24bd6a057f5bc8e039b2ae55e679fd5bf866f6466f6b160a8ef873d4524c58aa"
+  },
+  "independent_final_verification_sha256": "8137bd575091413be00a71fa03965edac9640480aa448a92114eb36b6675a4a1",
+  "independent_verification_source_sha256": "0d3e490fd8fdfbedfbef691fe90dea192905d2d0f24e19c4922f1997deeae9d4",
+  "verified_actual_returns": {
+    "seeded": 20,
+    "historical": 8,
+    "proof": "Raw trace left original cell, terminal cell and heading equal frozen initial pose."
+  },
+  "original_table_digests": {
+    "episodes.csv": "4bef07df4132e99f6793454395caa3237f736d27ac4218b621a1af44d1e78118",
+    "failures.csv": "9e915253fbc490b22821beda4d8ff18cd4cf8d3a01ac8fd7f90f4bef8c26a0cc",
+    "floor_summary.csv": "4f387dc94be1d7b89a7d0f22e6ef1a7f74cdd4fdfe3a656c21333956e9a238fd",
+    "summary.json": "a27703db9f6792b6561c2c60c9e6c41280079f9ab605489d8edfae3c2f018e54"
+  },
+  "corrected_table_digests": {
+    "episodes.csv": "e3986ce6ff18fd575e1c8e36a7428df6152eee867ede4ed74c21e07178ccd738",
+    "failures.csv": "5158c996b1d60ccfb69257dc9014037cf42399ec67eb689f1d769a0991c91327",
+    "floor_summary.csv": "baa5b7cfeb2e972348b51876927c869b49404b2da8b84e2f2eed4bcda50a171d",
+    "summary.json": "62fbb5ced888874e6bdcc8dfae1742b163fbca32c54f454c0c0708143748a90c"
+  }
+}

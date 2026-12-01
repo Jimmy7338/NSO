@@ -1,0 +1,49 @@
+{
+  "schema": "nso_ras_outbound_horizon_and_reobservation_v1",
+  "repository": "Jimmy7338/NSO",
+  "branch": "codex/robot-evidence-20261104",
+  "base_commit": "bcebe0946851b87c81c4677b8688c130bc429689",
+  "source": "Archived regional actor, original native candidate generation and weighted local S refinement",
+  "purpose": "Separate the contribution of predicting unknown space along the entire approach from the additional contribution of measured-surface reobservation in the global regional ranker.",
+  "original_layouts": [
+    "ind26_vertical_spine",
+    "ind26_bent_corridor",
+    "ind26_offset_ring",
+    "ind26_double_loop"
+  ],
+  "holdout_start_count": 4,
+  "holdout_source_floor_count": 2,
+  "holdout_order": "Use the ordered, policy-free, frozen scene ledger supplied before holdout launch; two starts per source floor.",
+  "arms": {
+    "A": "Endpoint-only unknown-region sensing gain. No measured-surface reobservation reward.",
+    "B": "Deduplicated whole outbound union of that same unknown-region sensing gain. No measured-surface reobservation reward.",
+    "C": "The B estimate plus the original whole-outbound gain for reobserving already measured surfaces."
+  },
+  "fixed": "Same observed-state inputs and eligible candidate set within each decision, cap handling, score coefficients, region attribution, directed reachable footprint, regional and local fallback behavior, exact start position and heading, RGB-D and planar laser, pose and planner state, sensor randomization, fusion, native action guard, local S, budget, return policy and evaluation.",
+  "budget": 192,
+  "capture_paid": [0, 48, 96, 144, 192],
+  "local_auxiliary_weights": {"unknown_weight": 0.25, "action_cost": 0.2},
+  "local_route_invariants": {
+    "max_extra_outbound_actions": 8,
+    "score_equality_tolerance": 1e-9,
+    "min_unknown_union_ratio": 0.95,
+    "azimuth_bins": 8
+  },
+  "same_state_launch_gate": "Before launching any actor, independently verify A, B and C on exactly the same frozen observed belief, native and certified regional options, return ledger and local continuation. Require the A/B endpoint and outbound relation, and C minus B to equal the inherited measured-surface term under common rules. Freeze the code, prospective protocol, original or holdout static inputs, and validation receipt.",
+  "execution": "Cold native closed loops run all three arms from every registered start. C is rerun from the original observed state for simultaneous A/B/C first-split audits; earlier archive outcomes are reference evidence. Charge every native translation, turn and return action. Retain original and independent holdout cohorts separately. Log all guard interventions, collisions, non-attainment and true native termination, and preserve any technical failure and the one same-freeze process retry. A scientific outcome never triggers a process retry.",
+  "contrasts": [
+    {"left": "C", "right": "B", "role": "primary measured-surface reobservation contribution"},
+    {"left": "B", "right": "A", "role": "secondary future viewpoint-horizon contribution"},
+    {"left": "C", "right": "A", "role": "secondary combined contribution"}
+  ],
+  "metrics": {
+    "main_paid": 96,
+    "coverage": "Correctly observed reachable free cells divided by the independent true reachable count at each actual action. A95 is the first actual action with correct coverage at least 95 percent, with censoring on the true terminal clock.",
+    "map": "Whole-scene precision, recall and F1 at 5 cm, and J equal to F1 times correct reachable coverage. Report at actual action 96, 192 and terminal when available. Also compare each pair at its exact last common paid action and indicate whether each arm returned and at what action. Absent or unavailable observations remain missing.",
+    "native": "Exact heading-aware return, native reason, collisions, actual path length, charged planning times and native guard outcomes.",
+    "pair_final": "For each within-start contrast the final paired clock is the minimum of the two actual terminal paid clocks. If either fused mesh is missing at that clock, passively regenerate the missing observation/TSDF checkpoint with the archived charged actions and exact sensor checks, never substituting the later terminal mesh.",
+    "independence": "Report original floors as four units. Holdout starts are paired within source floor; include four start contrasts and two equal-weight source-floor means without treating two starts in one floor as two independent floors."
+  },
+  "case_selection": "Across all eight registered starts, choose the maximum and minimum available C minus B F1 at the C/B exact last common paid action. Canonical layout identifier is the deterministic tie breaker. Keep every other pair in the numeric tables. If only one comparison is available report one illustrative case and the missing denominators.",
+  "access": "The actor reads only acquired sensors, map state and navigation feedback. Private simulator scene geometry determines rendering and collision. The independently fixed reference, metric masks, and any prior formal measured outcomes remain outside actor inputs."
+}
