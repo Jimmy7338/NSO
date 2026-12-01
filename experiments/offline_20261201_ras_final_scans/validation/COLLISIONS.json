@@ -1,0 +1,46 @@
+{
+  "schema": "nso.ras.final.scan_collision_review.v1",
+  "status": "pass",
+  "execution": "unchanged",
+  "archive_scope": "12 completed Nov 29 A/B/C scanned-scene simulation outcomes. All nine collision prefixes are from prior development evidence.",
+  "certified_unmodified_action_guard_files_sha256": {
+    "/home/ouc/nso_robot/analyses/reproduction_20261104/simulation_publication_stage/experiments/unknown_exploration_20261104/source/nso/execution_guard_v8.py": "94affb7c6e513471aae87d6ffddd94c2d1678f663f9dd1fc67b50c2c51eb17ca"
+  },
+  "collision_replay": {
+    "total": 9,
+    "body_band_intersections": 0,
+    "same_edge_oriented_count": 5,
+    "causes": {
+      "unmeasured_exterior_support": 4,
+      "excessive_ground_height_relief": 2,
+      "unsupported_footprint_projection": 3
+    },
+    "online_history_only_rejection_causes": {
+      "missing_positive_ground_support": 5,
+      "lower_floor_evidence_in_capsule": 2,
+      "measured_full_capsule": 1,
+      "missing_measured_rgbd_body_clearance": 1
+    }
+  },
+  "known_traversed_control_actions": {
+    "count": 32,
+    "old_execution_actual_success_count": 32,
+    "all_or_nothing_raw_sweep_certificate_would_admit": 2
+  },
+  "frozen_execution_decision_basis": [
+    "All nine archived forward actions were admitted by the unchanged observed-occupancy guard. The private simulator's original source scan rejected all nine sweeps.",
+    "Four collision episodes had exterior cells without downward scan support. One Replica edge caused two episodes and has local height relief 30.266 mm under a 30 mm simulator tolerance.",
+    "All three HM3D failures were the same edge. Its projected ground residual is 6.8207e-8 square metres, greater than the 5e-8 direct-projection limit. All 33,140 downward samples hit in-band ground. Online evidence differed with prior trajectory.",
+    "On two archived traversed-control prefixes the previous full RGB-D/laser swept-volume certificate would reject 30 of 32 successful actions and would still admit one recorded HM3D collision. Existing evidence does not justify replacing the common execution guard."
+  ],
+  "qualification": "Physics classes concern the simulator source scan. They do not establish real-world collision or terrain. Retain collision terminations and all missing evaluation clocks in the final simulation report.",
+  "evidence_sha256": {
+    "validation/collisions.py": "94376cfe2afc9f89207fd437f05ec692dc027af4a535bef316673df5955707fd",
+    "validation/COLLISION_DIAGNOSIS.json": "f729be1e48e4365fa905030ffce0c714b2a6a36779040f15db07314e3cb45679",
+    "validation/archived_controls.py": "7cda8548602cd5ee0813d44da73abf9f5f856d2bea23d1d504b1511699bcb2f7",
+    "validation/ARCHIVED_TRAVERSED_CONTROLS.json": "02766eec5e61cd3957fabf2b76e115f22566748d1b41dc56d64bdea104c71817"
+  },
+  "archive_freeze_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/HOLDOUT_FREEZE.json",
+  "archive_freeze_sha256": "a06454920611f4c8085b72015438df0d5c0c0759171861cf0314bf5def711395",
+  "verified_unix_s": 1796098155.337902
+}

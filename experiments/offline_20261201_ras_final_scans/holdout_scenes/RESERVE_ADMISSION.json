@@ -1,0 +1,16 @@
+{
+  "schema": "nso.ras_final_scan_prospective_compact_reserve.v1",
+  "registered_local_time": "2026-12-01T12:35:05+08:00",
+  "formal_policy_executions_before_amendment": 0,
+  "rationale": "The user specified usable independent scanned scenes and two starts, without a minimum area or room count. Keep the historical strict sample first and reserve previously unseen compact scans for study shortages. Site selection continues to use only geometry, provenance and cold sensor feasibility.",
+  "source_order": "The fixed SCENE_SOURCE_ORDER.json applies within each tier. Finish determining the strict tier before including compact reserves. A source appears in at most one tier.",
+  "strict_tier": "Retain all inherited requirements and the original exact or upper-bound rejection evidence.",
+  "reserve_tier": {
+    "minimum_connected_swept_component_m2": 8.0,
+    "minimum_start_separation_m": 3.0,
+    "minimum_initial_rgbd_hit_fraction": 0.5,
+    "start_count": 2,
+    "start_selection": "First seek separate eligible high-clearance cores in the main component. Prefer each core's center then clearance then index. Rank remote cores by descending swept distance. If a valid separate-core pair is unavailable, prefer the main core for the first pose and choose the highest-clearance distance-tied farthest viable site for the second. If no qualifying core exists, rank first starts by descending clearance then component centroid distance then index. Select headings with the inherited maximum forward range rule, and verify positive unseen free-space support in both cold packets."
+  },
+  "common": "Retain physical source identity, native reconstructed surfaces, known development exclusion, inherited radius and exact swept topology, V2 formal support, fixed evaluator reference, common sensor set, 192 paid-action budget, and primary paid-action 96."
+}

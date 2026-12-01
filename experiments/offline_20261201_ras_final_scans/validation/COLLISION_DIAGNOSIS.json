@@ -1,0 +1,1088 @@
+{
+  "schema": "nso.ras.final.archived_collision_diagnosis.v1",
+  "status": "diagnosis_pass",
+  "source_phase_receipt_sha256": "02218c83571c021b1ab6ee1bd84dfba0380039e49b116c4241decf94a966f7bc",
+  "source_phase_receipt_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/phase_receipt.json",
+  "source_motion_source_sha256": "67247aa346b0331234b59fd9677187df1a38e4ff8fc11a16c6d3e07643d9f46b",
+  "online_sensor_certificate_source_sha256": "0dc4aa646d200e6da7ad774f1584eab94759c4069f47d0cb664e9b9ac5033a2f",
+  "archived_episodes": 12,
+  "collision_episodes": 9,
+  "causes": {
+    "unmeasured_exterior_support": 4,
+    "excessive_ground_height_relief": 2,
+    "unsupported_footprint_projection": 3
+  },
+  "sensor_certificate_reasons": {
+    "missing_positive_ground_support": 5,
+    "lower_floor_evidence_in_capsule": 2,
+    "measured_full_capsule": 1,
+    "missing_measured_rgbd_body_clearance": 1
+  },
+  "failure_cases": [
+    {
+      "floor": "replica_apartment1",
+      "layout": "ras29_replica_apartment1_s1",
+      "arm": "A",
+      "collision_paid": 156,
+      "source_cell": [
+        39,
+        6
+      ],
+      "target_cell": [
+        39,
+        5
+      ],
+      "heading": 3,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_replica_apartment1_s1/A/attempt_001/run/steps.json",
+      "steps_sha256": "e4d4e7b614f7a919de10ede3b4121fb5531912bcf4c49fda4964cb9b87ec69c5",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "e19d750c09c65857034cb57d3021349141c001da44d8e310a5281090f9b1f78a",
+        "rgb_values_sha256": "4ed3cb967aea5234d12683b7a7c1605fb618de88acb36a411bb41bb94963aa36",
+        "scan_ranges_sha256": "6624ade2ff5afb817234c7a40b6b0c2baa507a99dd4693f59b9290bcbbb9087f"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_replica_apartment1_s1/single_observation_cold_start/plan-4",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 7.0,
+      "target_grid_clearance_cells": 6.0,
+      "observed_local_grid": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unmeasured_exterior_support",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": null,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": false,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.058576631028384174,
+        "missing_strict_floor_projection_m2": 0.03978431813574969,
+        "missing_source_projection_m2": 0.03978431813574969,
+        "unmeasured_exterior_m2": 0.03978431813574966,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 6368,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": 0.03484943509101868,
+        "finite_max_height_m": 0.05107230693101883,
+        "finite_height_relief_m": 0.016222871840000153,
+        "max_local_probe_height_change_m": 0.00039827823638916016,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 402,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 601,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "replica_apartment1",
+      "layout": "ras29_replica_apartment1_s1",
+      "arm": "B",
+      "collision_paid": 156,
+      "source_cell": [
+        39,
+        6
+      ],
+      "target_cell": [
+        39,
+        5
+      ],
+      "heading": 3,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_replica_apartment1_s1/B/attempt_001/run/steps.json",
+      "steps_sha256": "76a1e9d63607887a3f1e9c6b533d688d24ef142025e270d8671e3bf7807f2a15",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "e19d750c09c65857034cb57d3021349141c001da44d8e310a5281090f9b1f78a",
+        "rgb_values_sha256": "4ed3cb967aea5234d12683b7a7c1605fb618de88acb36a411bb41bb94963aa36",
+        "scan_ranges_sha256": "6624ade2ff5afb817234c7a40b6b0c2baa507a99dd4693f59b9290bcbbb9087f"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_replica_apartment1_s1/single_observation_cold_start/plan-4",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 7.0,
+      "target_grid_clearance_cells": 6.0,
+      "observed_local_grid": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unmeasured_exterior_support",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": null,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": false,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.058576631028384174,
+        "missing_strict_floor_projection_m2": 0.03978431813574969,
+        "missing_source_projection_m2": 0.03978431813574969,
+        "unmeasured_exterior_m2": 0.03978431813574966,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 6368,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": 0.03484943509101868,
+        "finite_max_height_m": 0.05107230693101883,
+        "finite_height_relief_m": 0.016222871840000153,
+        "max_local_probe_height_change_m": 0.00039827823638916016,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 402,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 601,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "replica_apartment1",
+      "layout": "ras29_replica_apartment1_s1",
+      "arm": "C",
+      "collision_paid": 157,
+      "source_cell": [
+        40,
+        6
+      ],
+      "target_cell": [
+        40,
+        5
+      ],
+      "heading": 3,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_replica_apartment1_s1/C/attempt_001/run/steps.json",
+      "steps_sha256": "712be5fc2090c08bfbce94bf97087c2fa508cb78f18acefd37121b509fd1c2c8",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "e19d750c09c65857034cb57d3021349141c001da44d8e310a5281090f9b1f78a",
+        "rgb_values_sha256": "4ed3cb967aea5234d12683b7a7c1605fb618de88acb36a411bb41bb94963aa36",
+        "scan_ranges_sha256": "24d77cf82b515d9794a48bd9be5ac145b1d6307b462fe09b3353b7188ae86a33"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_replica_apartment1_s1/single_observation_cold_start/plan-4",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 7.0,
+      "target_grid_clearance_cells": 6.0,
+      "observed_local_grid": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unmeasured_exterior_support",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": null,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": false,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.05805826968280241,
+        "missing_strict_floor_projection_m2": 0.039925931710158354,
+        "missing_source_projection_m2": 0.039925931710158354,
+        "unmeasured_exterior_m2": 0.03992593171015838,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 6439,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": 0.03276429325342178,
+        "finite_max_height_m": 0.04919728636741638,
+        "finite_height_relief_m": 0.0164329931139946,
+        "max_local_probe_height_change_m": 0.00039827823638916016,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 335,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 601,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "replica_apartment1",
+      "layout": "ras29_replica_apartment1_s2",
+      "arm": "A",
+      "collision_paid": 75,
+      "source_cell": [
+        49,
+        9
+      ],
+      "target_cell": [
+        50,
+        9
+      ],
+      "heading": 2,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_replica_apartment1_s2/A/attempt_001/run/steps.json",
+      "steps_sha256": "c449d9039cb6d4f13bb7936254a2538da419093762aafe049870fba956de0590",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "619ea714756356e2e336f4e8b2a060616a4cba09e39746cb447869238497eba6",
+        "rgb_values_sha256": "8c80110174740e74a35fa74428694b1d8d9d19f3ef5f66fe85063b53c3431dd3",
+        "scan_ranges_sha256": "443e994208f1cfaf67e4c23be71428b760679fc0fdaa7044de9776057825dbcf"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_replica_apartment1_s2/single_observation_cold_start/plan-3",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 10.0,
+      "target_grid_clearance_cells": 10.0,
+      "observed_local_grid": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unmeasured_exterior_support",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": null,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": false,
+        "strict_centerline_supported": false,
+        "strict_centerline_floor_margin_m": 0.0,
+        "missing_strict_floor_projection_m2": 0.003139577547567569,
+        "missing_source_projection_m2": 0.003017056499362021,
+        "unmeasured_exterior_m2": 0.00301705649936202,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 488,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": 0.017943620681762695,
+        "finite_max_height_m": 0.032228946685791016,
+        "finite_height_relief_m": 0.01428532600402832,
+        "max_local_probe_height_change_m": 0.0015912503004074097,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 5,
+        "probes": 604,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 604,
+        "probes": 604,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "replica_apartment1",
+      "layout": "ras29_replica_apartment1_s2",
+      "arm": "B",
+      "collision_paid": 161,
+      "source_cell": [
+        44,
+        40
+      ],
+      "target_cell": [
+        45,
+        40
+      ],
+      "heading": 2,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_replica_apartment1_s2/B/attempt_001/run/steps.json",
+      "steps_sha256": "1411bdd642e75519ca66f138000c4def66d744a340b28fb69588fe0c3f3b7cae",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "5ae69e3fe4f34f85f092ee5e8c87f9e532cc5dfb5d6af0fd19f81b3cf5127628",
+        "rgb_values_sha256": "4258bc583f96bc5790bec303646c3db19128fa0bb71a1708f3861947e7b203db",
+        "scan_ranges_sha256": "0a6a05591b89270e253fc561704112eab5f3c51221b9d1e5a224cdf15b927495"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_replica_apartment1_s2/single_observation_cold_start/plan-4",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 2.0,
+      "target_grid_clearance_cells": 2.0,
+      "observed_local_grid": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "excessive_ground_height_relief",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": 0.32143303318685756,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": true,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.01950808198206211,
+        "missing_strict_floor_projection_m2": 0.015013437164599701,
+        "missing_source_projection_m2": 0.0,
+        "unmeasured_exterior_m2": 0.0,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": true,
+        "downward_probes": 33140,
+        "no_return_probes": 0,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": -0.07953941822052002,
+        "finite_max_height_m": -0.04927317798137665,
+        "finite_height_relief_m": 0.03026624023914337,
+        "max_local_probe_height_change_m": 0.0014963001012802124,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "lower_floor_evidence_in_capsule",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": 0.32167298272252065,
+          "lower_support": 0.014151612917581602
+        }
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 604,
+        "probes": 604,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "replica_apartment1",
+      "layout": "ras29_replica_apartment1_s2",
+      "arm": "C",
+      "collision_paid": 127,
+      "source_cell": [
+        44,
+        40
+      ],
+      "target_cell": [
+        45,
+        40
+      ],
+      "heading": 2,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_replica_apartment1_s2/C/attempt_001/run/steps.json",
+      "steps_sha256": "d444ee145125c02bd0d7225b72b4313e375c2dc246bcb572ba4ab3c443080701",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "5ae69e3fe4f34f85f092ee5e8c87f9e532cc5dfb5d6af0fd19f81b3cf5127628",
+        "rgb_values_sha256": "4258bc583f96bc5790bec303646c3db19128fa0bb71a1708f3861947e7b203db",
+        "scan_ranges_sha256": "0a6a05591b89270e253fc561704112eab5f3c51221b9d1e5a224cdf15b927495"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_replica_apartment1_s2/single_observation_cold_start/plan-3",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 2.0,
+      "target_grid_clearance_cells": 2.0,
+      "observed_local_grid": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "excessive_ground_height_relief",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": 0.32143303318685756,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": true,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.01950808198206211,
+        "missing_strict_floor_projection_m2": 0.015013437164599701,
+        "missing_source_projection_m2": 0.0,
+        "unmeasured_exterior_m2": 0.0,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": true,
+        "downward_probes": 33140,
+        "no_return_probes": 0,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": -0.07953941822052002,
+        "finite_max_height_m": -0.04927317798137665,
+        "finite_height_relief_m": 0.03026624023914337,
+        "max_local_probe_height_change_m": 0.0014963001012802124,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "lower_floor_evidence_in_capsule",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": 0.32167298272252065,
+          "lower_support": 0.014151612917581602
+        }
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 604,
+        "probes": 604,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "hm3d_00770",
+      "layout": "ras29_hm3d_00770_s2",
+      "arm": "A",
+      "collision_paid": 68,
+      "source_cell": [
+        60,
+        71
+      ],
+      "target_cell": [
+        60,
+        72
+      ],
+      "heading": 1,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_hm3d_00770_s2/A/attempt_001/run/steps.json",
+      "steps_sha256": "b2e8086495010cb28bf2fd52602a771ad12bdde8d7047a62e2f5c9d9b85b1078",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "e05902cd410302b57d04d98a1a8ea4611be189fef15fedb64e12fc817dac56d6",
+        "rgb_values_sha256": "7cfc94c11e22dc0a1938501aa848c522203a480fa9b4d943da351727d1e54f97",
+        "scan_ranges_sha256": "3a5fe72be415ffdbb28754b30864ac5fda8c2ca32c66e8a7d27c00610f8e3876"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_hm3d_00770_s2/single_observation_cold_start/plan-4",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 2.23606797749979,
+      "target_grid_clearance_cells": 2.8284271247461903,
+      "observed_local_grid": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unsupported_footprint_projection",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": 0.5334489822387685,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": true,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.08007692363356989,
+        "missing_strict_floor_projection_m2": 6.820715174907066e-08,
+        "missing_source_projection_m2": 6.820715174907066e-08,
+        "unmeasured_exterior_m2": 0.0,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 0,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": -0.0035340487957000732,
+        "finite_max_height_m": -0.0011778771877288818,
+        "finite_height_relief_m": 0.0023561716079711914,
+        "max_local_probe_height_change_m": 0.00015072524547576904,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": true,
+        "reason": "measured_full_capsule",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "probes": 601,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 601,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "hm3d_00770",
+      "layout": "ras29_hm3d_00770_s2",
+      "arm": "B",
+      "collision_paid": 74,
+      "source_cell": [
+        60,
+        71
+      ],
+      "target_cell": [
+        60,
+        72
+      ],
+      "heading": 1,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_hm3d_00770_s2/B/attempt_001/run/steps.json",
+      "steps_sha256": "60931f796a2c95e3fc81d5b681d39b7516679664794e70b9a2b6726fc31e1992",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "e05902cd410302b57d04d98a1a8ea4611be189fef15fedb64e12fc817dac56d6",
+        "rgb_values_sha256": "7cfc94c11e22dc0a1938501aa848c522203a480fa9b4d943da351727d1e54f97",
+        "scan_ranges_sha256": "3a5fe72be415ffdbb28754b30864ac5fda8c2ca32c66e8a7d27c00610f8e3876"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_hm3d_00770_s2/single_observation_cold_start/plan-5",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 2.23606797749979,
+      "target_grid_clearance_cells": 2.8284271247461903,
+      "observed_local_grid": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unsupported_footprint_projection",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": 0.5334489822387685,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": true,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.08007692363356989,
+        "missing_strict_floor_projection_m2": 6.820715174907066e-08,
+        "missing_source_projection_m2": 6.820715174907066e-08,
+        "unmeasured_exterior_m2": 0.0,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 0,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": -0.0035340487957000732,
+        "finite_max_height_m": -0.0011778771877288818,
+        "finite_height_relief_m": 0.0023561716079711914,
+        "max_local_probe_height_change_m": 0.00015072524547576904,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_measured_rgbd_body_clearance",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 86,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 601,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      }
+    },
+    {
+      "floor": "hm3d_00770",
+      "layout": "ras29_hm3d_00770_s2",
+      "arm": "C",
+      "collision_paid": 84,
+      "source_cell": [
+        60,
+        71
+      ],
+      "target_cell": [
+        60,
+        72
+      ],
+      "heading": 1,
+      "radius_m": 0.2,
+      "steps_path": "/home/ouc/nso_robot/analyses/ras_outbound_ablation_20261129/execution/holdout/ras29_hm3d_00770_s2/C/attempt_001/run/steps.json",
+      "steps_sha256": "b0e049fe9543c3033d1efa86093f7dbdf8f30040ca478b05c7c5e7d68fa0991a",
+      "before_action_sensor_hashes_verified": {
+        "depth_values_sha256": "e05902cd410302b57d04d98a1a8ea4611be189fef15fedb64e12fc817dac56d6",
+        "rgb_values_sha256": "7cfc94c11e22dc0a1938501aa848c522203a480fa9b4d943da351727d1e54f97",
+        "scan_ranges_sha256": "3a5fe72be415ffdbb28754b30864ac5fda8c2ca32c66e8a7d27c00610f8e3876"
+      },
+      "executor_guard_reason": "known_safe_return_within_budget",
+      "global_option_id": "same-goal-holdout-ras29_hm3d_00770_s2/single_observation_cold_start/plan-5",
+      "phase_before_action": "outbound",
+      "origin_belief": 0,
+      "target_belief": 0,
+      "origin_grid_clearance_cells": 2.23606797749979,
+      "target_grid_clearance_cells": 2.8284271247461903,
+      "observed_local_grid": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_recheck": {
+        "cause": "unsupported_footprint_projection",
+        "body_band_intersection": false,
+        "closest_projected_body_hit_m": 0.5334489822387685,
+        "repaired_sweep_allowed": false,
+        "start_disk_allowed": true,
+        "end_disk_allowed": true,
+        "strict_centerline_supported": true,
+        "strict_centerline_floor_margin_m": 0.08007692363356989,
+        "missing_strict_floor_projection_m2": 6.820715174907066e-08,
+        "missing_source_projection_m2": 6.820715174907066e-08,
+        "unmeasured_exterior_m2": 0.0,
+        "source_direct_projection_residual_allowed": false,
+        "source_seam_receipt_allowed": false,
+        "downward_probes": 33140,
+        "no_return_probes": 0,
+        "downward_return_below_band": 0,
+        "downward_return_above_band": 0,
+        "finite_min_height_m": -0.0035340487957000732,
+        "finite_max_height_m": -0.0011778771877288818,
+        "finite_height_relief_m": 0.0023561716079711914,
+        "max_local_probe_height_change_m": 0.00015072524547576904,
+        "frozen_relief_limit_m": 0.03,
+        "frozen_nominal_ground_band_m": [
+          -0.09,
+          0.09
+        ]
+      },
+      "online_prefix_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 9,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      },
+      "online_latest_packet_full_sweep_certificate": {
+        "allowed": false,
+        "reason": "missing_positive_ground_support",
+        "nearest_measured_m": {
+          "lidar": null,
+          "rgbd": null,
+          "lower_support": null
+        },
+        "unsupported_xy_probes": 601,
+        "probes": 601,
+        "missing_only_starting_disk": false
+      }
+    }
+  ],
+  "qualification": "Source mesh rays are offline diagnostics. Raw prefix certificates used closed-loop measurements only. Replay does not execute or reselect formal policy."
+}
