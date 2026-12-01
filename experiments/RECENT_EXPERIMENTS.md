@@ -4,6 +4,7 @@
 
 | 日期 | 实验 | 成果入口 |
 | --- | --- | --- |
+| 12 月 1 日 | RAS 四楼 TARE 五种子核验（20 轮） | [结果与复核](offline_20261201_ras_tare_repeat/README.md) · [Windows 结果包](offline_20261201_ras_tare_repeat/RAS_TARE_REPETITION_RESULTS.zip) · [英文结果段](offline_20261201_ras_tare_repeat/PAPER_RESULTS_EN.md) |
 | 12 月 1 日 | RAS 扫描楼层投稿前对照（4 楼层、8 起点、24 轮） | [说明与协议](offline_20261201_ras_final_scans/README.md) · [逐楼配对及终止](offline_20261201_ras_final_scans/results/formal/RESULTS_ZH.md) · [运行台账](offline_20261201_ras_final_scans/execution/formal/phase_receipt.json) |
 | 11 月 26 日 | RAS 四楼因子消融（8 轮新增、8 轮复用） | [协议与结果](offline_20261126_ras_regional_factorial/README.md) · [交互与逐楼结果](offline_20261126_ras_regional_factorial/factor_audit/A_FACTOR_RESULTS.md) · [原生地图图件](offline_20261126_ras_regional_factorial/paper/checkpoints_a96.pdf) |
 | 11 月 29 日 | 去程评分三组消融（24 轮） | [审稿结论](offline_20261129_ras_outbound_ablation/REVIEW_ZH.md) · [冻结协议](offline_20261129_ras_outbound_ablation/PROTOCOL.json) |
