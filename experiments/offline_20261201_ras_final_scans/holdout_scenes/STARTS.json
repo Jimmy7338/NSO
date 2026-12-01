@@ -1,0 +1,913 @@
+{
+  "schema": "nso.ras_final_scan_registered_starts.v1",
+  "frozen_unix_s": 1796105902.769527,
+  "actor_select_calls": 0,
+  "candidate_registry_sha256": "7daf3e0b389e3aa484c399bf279dd75f124a070095cf49c97db4606e70cf1217",
+  "compact_reserve_admission_sha256": "1582cc76597e79ccbb344935c800259aed33298a849ffabdec5b904a1bd1e251",
+  "actual_v2_reserve_admission_sha256": "bb749fd575b7671942c983a6d153be402e3b9cc030380e64edf93f0ada20bb85",
+  "admitted_test_floors": [
+    "mp3d_habitat_example",
+    "replica_apartment0_lower",
+    "replica_apartment0_upper",
+    "gibson_rs"
+  ],
+  "admission": {
+    "reference": "Supplied textured triangle mesh, fixed and never exposed to actors.",
+    "motion": "Metric 0.20 m cells, 0.20 m circular footprint and continuous swept capsules.",
+    "body_collision_band_m": [
+      0.15,
+      1.2
+    ],
+    "scan_floor_support_band_m": [
+      -0.09,
+      0.09
+    ],
+    "scan_floor_normal_abs_cosine_minimum": 0.96,
+    "floor_choice": "Largest upward horizontal area in a 0.05 m Z bin; weighted mean of that bin's face heights. Other floors remain in the renderer but are not part of the traversability reference.",
+    "component_choice": "Largest floor-support/capsule connected component. Require at least 20 sq m and at least two geometry-separated room cores.",
+    "room_core": "Connected after clearance threshold 0.48 m, minimum core area 0.64 sq m (16 grid cells); assign underlying navigable catchments by graph distance and report descriptive topology rather than official room labels. Initial 2 sq m core check and all source rejections retained in admission_v1.",
+    "unrelated_development_only": "Require 8 sq m of connected capsule-reachable floor and one 0.64 sq m core. Development scan never included in formal sample.",
+    "starts": "Two room-core starts, graph-separated by at least 3 m. Candidate near each largest/separated core's center, then descending capsule clearance; cardinal heading maximizing forward unclipped geometric visibility. Require valid RGB-D and planar scan with >0 unseen reachable cells at each frozen start.",
+    "selection": "Use evaluation source registry order and preserve exclusions, including previously used floors. Use only fixed geometry/cold-sensor feasibility, and seal every formal floor before consulting policy output.",
+    "minimum_fraction_depth_hits": 0.5,
+    "budget": 192,
+    "assume_labels": "All three modes use only acquired RGB-D and scan inputs. Scene adapters provide zero category/instance labels because author meshes do not supply verified labels."
+  },
+  "layouts": {
+    "ras01_mp3d_habitat_example_compact_s1": {
+      "start": [
+        28,
+        16
+      ],
+      "heading": 1,
+      "xy_world_m": [
+        3.3000000000000003,
+        4.7
+      ],
+      "xyz_source_m": [
+        -9.3,
+        0.7000000000000002,
+        1.1905107885073085
+      ],
+      "depth_hit_fraction": 0.9610185185185185,
+      "initial_cardinal_range_m": [
+        3.2995009422302246,
+        10.141535758972168,
+        3.473646402359009,
+        0.8948742151260376
+      ],
+      "source_floor": "mp3d_habitat_example",
+      "start_index": 1,
+      "shape": [
+        52,
+        92
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          12.600000000000001
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.009489211492691423
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201581,
+      "scene_role": "independent_test",
+      "admission_tier": "compact_reserve",
+      "source_preflight_sha256": "43c773c47f6950e1c82573027f4797a76eef97545928d60a863af330f670f543"
+    },
+    "ras01_mp3d_habitat_example_compact_s2": {
+      "start": [
+        33,
+        79
+      ],
+      "heading": 3,
+      "xy_world_m": [
+        15.9,
+        3.7
+      ],
+      "xyz_source_m": [
+        3.299999999999999,
+        -0.2999999999999998,
+        1.1905107885073085
+      ],
+      "depth_hit_fraction": 0.9948148148148148,
+      "initial_cardinal_range_m": [
+        0.36890843510627747,
+        1.2638925313949585,
+        1.7399433851242065,
+        6.511232852935791
+      ],
+      "source_floor": "mp3d_habitat_example",
+      "start_index": 2,
+      "shape": [
+        52,
+        92
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          12.600000000000001
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.009489211492691423
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201582,
+      "scene_role": "independent_test",
+      "admission_tier": "compact_reserve",
+      "source_preflight_sha256": "43c773c47f6950e1c82573027f4797a76eef97545928d60a863af330f670f543"
+    },
+    "ras01_replica_apartment0_lower_compact_s1": {
+      "start": [
+        65,
+        33
+      ],
+      "heading": 3,
+      "xy_world_m": [
+        6.7,
+        3.9000000000000004
+      ],
+      "xyz_source_m": [
+        2.3,
+        -7.1,
+        -0.32172068767772855
+      ],
+      "depth_hit_fraction": 1.0,
+      "initial_cardinal_range_m": [
+        1.2839528322219849,
+        1.7313642501831055,
+        1.3975327014923096,
+        4.569969177246094
+      ],
+      "source_floor": "replica_apartment0_lower",
+      "start_index": 1,
+      "shape": [
+        85,
+        58
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.4
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.5217206876777285
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201651,
+      "scene_role": "independent_test",
+      "admission_tier": "compact_reserve",
+      "source_preflight_sha256": "15a30988a23cd560f996786202b8fd24cc42566282c351650ade0cf0cb1b8b51"
+    },
+    "ras01_replica_apartment0_lower_compact_s2": {
+      "start": [
+        34,
+        45
+      ],
+      "heading": 2,
+      "xy_world_m": [
+        9.1,
+        10.100000000000001
+      ],
+      "xyz_source_m": [
+        4.699999999999999,
+        -0.8999999999999986,
+        -0.32172068767772855
+      ],
+      "depth_hit_fraction": 0.994537037037037,
+      "initial_cardinal_range_m": [
+        0.3934759497642517,
+        0.3805951476097107,
+        3.32450008392334,
+        2.1023547649383545
+      ],
+      "source_floor": "replica_apartment0_lower",
+      "start_index": 2,
+      "shape": [
+        85,
+        58
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.4
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.5217206876777285
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201652,
+      "scene_role": "independent_test",
+      "admission_tier": "compact_reserve",
+      "source_preflight_sha256": "15a30988a23cd560f996786202b8fd24cc42566282c351650ade0cf0cb1b8b51"
+    },
+    "ras01_replica_apartment0_upper_compact_s1": {
+      "start": [
+        52,
+        28
+      ],
+      "heading": 0,
+      "xy_world_m": [
+        5.7,
+        6.5
+      ],
+      "xyz_source_m": [
+        1.2999999999999998,
+        -4.5,
+        2.520148719047258
+      ],
+      "depth_hit_fraction": 1.0,
+      "initial_cardinal_range_m": [
+        7.163435459136963,
+        0.8729219436645508,
+        4.929501056671143,
+        0.695821225643158
+      ],
+      "source_floor": "replica_apartment0_upper",
+      "start_index": 1,
+      "shape": [
+        85,
+        58
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.4
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.3201487190472578
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201661,
+      "scene_role": "independent_test",
+      "admission_tier": "compact_reserve",
+      "source_preflight_sha256": "913803c9cd7fbcf81eacdebfd73eef74aeb79905c64100a4c313422441b4640f"
+    },
+    "ras01_replica_apartment0_upper_compact_s2": {
+      "start": [
+        21,
+        17
+      ],
+      "heading": 1,
+      "xy_world_m": [
+        3.5,
+        12.700000000000001
+      ],
+      "xyz_source_m": [
+        -0.9000000000000004,
+        1.700000000000001,
+        2.520148719047258
+      ],
+      "depth_hit_fraction": 1.0,
+      "initial_cardinal_range_m": [
+        0.6174005270004272,
+        3.3804032802581787,
+        2.7284557819366455,
+        0.33010271191596985
+      ],
+      "source_floor": "replica_apartment0_upper",
+      "start_index": 2,
+      "shape": [
+        85,
+        58
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.4
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          11.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.3201487190472578
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201662,
+      "scene_role": "independent_test",
+      "admission_tier": "compact_reserve",
+      "source_preflight_sha256": "913803c9cd7fbcf81eacdebfd73eef74aeb79905c64100a4c313422441b4640f"
+    },
+    "ras01_gibson_rs_v2_s1": {
+      "start": [
+        31,
+        29
+      ],
+      "heading": 0,
+      "xy_world_m": [
+        5.9,
+        3.7
+      ],
+      "xyz_source_m": [
+        0.7000000000000002,
+        -1.5,
+        1.194575208652313
+      ],
+      "depth_hit_fraction": 1.0,
+      "initial_cardinal_range_m": [
+        4.954089164733887,
+        0.845004677772522,
+        2.565075635910034,
+        2.708643913269043
+      ],
+      "source_floor": "gibson_rs",
+      "start_index": 1,
+      "shape": [
+        50,
+        41
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          5.2
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          5.2
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0054247913476869886
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201691,
+      "scene_role": "independent_test",
+      "admission_tier": "v2_execution_reserve",
+      "source_preflight_sha256": "77ecb327d9c8e96b8a4f6ec7aeea7a6d170ab9fa71657823bcc46c8ef5d5fe6e"
+    },
+    "ras01_gibson_rs_v2_s2": {
+      "start": [
+        8,
+        11
+      ],
+      "heading": 2,
+      "xy_world_m": [
+        2.3000000000000003,
+        8.3
+      ],
+      "xyz_source_m": [
+        -2.9,
+        3.1000000000000005,
+        1.194575208652313
+      ],
+      "depth_hit_fraction": 0.9985185185185185,
+      "initial_cardinal_range_m": [
+        0.2530117928981781,
+        0.37673816084861755,
+        5.0631422996521,
+        0.9962685108184814
+      ],
+      "source_floor": "gibson_rs",
+      "start_index": 2,
+      "shape": [
+        50,
+        41
+      ],
+      "world_from_source": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          5.2
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          5.2
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0054247913476869886
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "seed": 20261201692,
+      "scene_role": "independent_test",
+      "admission_tier": "v2_execution_reserve",
+      "source_preflight_sha256": "77ecb327d9c8e96b8a4f6ec7aeea7a6d170ab9fa71657823bcc46c8ef5d5fe6e"
+    }
+  },
+  "verdicts": {
+    "bundlefusion_apt0": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "340e5b5788c7eab271c6ab3fe24c1c5b15951e10f2a0b0d17bb0f2701317cbbc",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "77c282fa60c3ba8cf7a70bc74f8f0ba0599b2d92667652414b9a110eeffc1b26",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "052ac7fe89a0aa196f05a3c82855174ca11031660732039ba9274b07066bca18",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_apt1": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "5854af2e57fda9d0ceecefc5b74b786f2909af563f39af3218b491134c25d009",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "0aaa77b041f1c9aa66ff9faaf83f904af33365085fcf2faa17770ba1646ea372",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "09f21044e6475d571f7ab3964ba143c9e9a3a52a778db9f80fbb74e21a6c1656",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_apt2": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "e1f9442628721f9398c7cd51094142b5b1a3c45bd830f0fc3c697d4967dd75fc",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "639adc3349b930a56edf0f6c0fa08ddfba28aff35f6e41ff88f2694c36851140",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "b9faeed6fc472531f6ff19f8e66aa41124b4563af1f80351e5e8eb4e276efcd6",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_office0": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "ddfd4942bfbd1236f53996d00ecec36d6ebe3adc1389048831f84b39686e534e",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "90271db62f321185fc18d008f6015b21b51865e06d79dec6668868f3d150d7a6",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "38636c43c0a3d38dd9f150f6a3f568f1f0cb8d82198c6117ace0121456e7a102",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_office1": {
+      "strict": {
+        "eligible": false,
+        "reason": "mesh_bounds_prove_existing_connected_area_requirement_impossible",
+        "preflight_sha256": "8e327449ba05a6228258a266fde9d2e467416d9c58f55cc5738892045372f7a6",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "cfbe9887f683101a51af59d5fd479539479faf42816a1e01cfe533a241686b13",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "5b2044ff74e7bb682ba1f3627931c608a4b66ae58cc2495c1376a34b12f0da3a",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_office2": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "d890479fa64190a20eff721d07972112d637be9028df4b4e540994f5bc8fc9ef",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "a04a945847ffc729db072d2cf111deb6b1d853b8f50896fb590b699496abf010",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "9f951b704dba24a22e42f397d2962b44ae4a23aea736bef21c6590440baab837",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_office3": {
+      "strict": {
+        "eligible": false,
+        "reason": "mesh_bounds_prove_existing_connected_area_requirement_impossible",
+        "preflight_sha256": "691fdd9c80713784b023e812ecd3722e2ca33080f35f938c50c875dd94fa6a13",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "1d43abf9b8b7c5132f4d9727a42d6cb128b384d1d8b99e71e9203922d6fdd5d9",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "a8f87368fca794604d181f1b82942b59c130e0cac183d34edabe11b98d8931a0",
+        "cold_preflight_sha256": null
+      }
+    },
+    "bundlefusion_copyroom": {
+      "strict": {
+        "eligible": false,
+        "reason": "mesh_bounds_prove_existing_connected_area_requirement_impossible",
+        "preflight_sha256": "1967f57cb8840f2e75d6f044e0ece246c7e575b9b9c722b25c35e9aa4591d573",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "0658f64b0df1648d659bd6302e00dbd86169869711fe02ffcd4d56c0b12a75eb",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "55fb38f8e284affbf40656d596a943c23a44ac22a279f1e953c05c2b9369a765",
+        "cold_preflight_sha256": null
+      }
+    },
+    "mp3d_habitat_example": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "5d783a9f40fda222eae270590cb0069fd3441e477b6673dce3d6f1300817f45d",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": true,
+        "reason": null,
+        "preflight_sha256": "43c773c47f6950e1c82573027f4797a76eef97545928d60a863af330f670f543",
+        "cold_preflight_sha256": "42438d6b51e51399ad767358606680eed5f0c8bd6aa62e075cb1727d829396c1"
+      },
+      "selected_tier": "compact_reserve",
+      "v2_execution_reserve": {
+        "eligible": null,
+        "reason": "another tier or higher source ranks filled this slot"
+      }
+    },
+    "scenenn_036": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "1b083462f582859a38d5b89d807f0f191fa0f9b52f61e056aeee68d2d942de91",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "f83751683f3ea991fa399a2dbb22723d3938efdc4f6e857e688fe8a062b90d0b",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "826bca4da32d26dbd37055b7cc8d45aa5597e35f8f3141917c493a57fca34e8e",
+        "cold_preflight_sha256": null
+      }
+    },
+    "scenenn_038": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "35714d5f9e959ef8b451e7d1853eec3ba0bc53fa8aeb982da13ec7084551a1bf",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "5fee5e54c27e63e10c8cb61f1193b518450b3e3c9b2e1532d76efc91c83ac676",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "e6abc93cdfccdd0827d3a13e4c264cb72dfa0f59325ba8e56583468d377aa6f5",
+        "cold_preflight_sha256": null
+      }
+    },
+    "scenenn_057": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "1d4297d08f43d5a3a75db72bd793d6e0616178c65371011bbdcddfba1a851f48",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "9c50dbc72527407dc1fda48d92fec8f916d682b87a5880fdb74b4e8352012df0",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "208c06b8751694c2256e736b244f593698cff50963a91c2976c57eee05f74d96",
+        "cold_preflight_sha256": null
+      }
+    },
+    "scenenn_086": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "35e83b49b04cc2437f4e0c3e503c57fbca4f13b70e8ef588806ba628b2bce26e",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "dd1d0d7bfaf27ee7377057cd0e3a7268573f34ddfa8ca519ee009f1f9aac0545",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "42c244713b68760f4aa8dcf93ee7566a749addd802e733b46572ed4d9bc5ce35",
+        "cold_preflight_sha256": null
+      }
+    },
+    "scenenn_201": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "372cc53b8bf7ecd630ec11bf985db22403d5e195d2d9f800edf8d1de89ed4878",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "4c11e81237ccc235cbbc1bddf9c227e1bc94c6618a5087a3cd89090be0bd7fcd",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "7f980f53fd24c2d32325442b5af6277eb790d85cb83da22c2095a700172f97e7",
+        "cold_preflight_sha256": null
+      }
+    },
+    "scenenn_202": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "b31ac69a19f0bb16e5c06bc84916e93836fb1f363afc8bd80933bc6a797cdff9",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "4c0f761341123a40f54f80ab0d4b8478ec856efd17bbbb5234b4c792dc8bf938",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "c9e672e1206ca325cdcad718dc5d37c1818bcfcd6b127c6c539ffb87b6a8593c",
+        "cold_preflight_sha256": null
+      }
+    },
+    "replica_apartment0_lower": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "87e926be817277606caec3e3e684a77278f04b02c4814b936f1523ad409ae880",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": true,
+        "reason": null,
+        "preflight_sha256": "15a30988a23cd560f996786202b8fd24cc42566282c351650ade0cf0cb1b8b51",
+        "cold_preflight_sha256": "e3c280a2307328e753b4aa0a5a93eadd7c339c77fedd6425c2f98a3c1306069e"
+      },
+      "selected_tier": "compact_reserve",
+      "v2_execution_reserve": {
+        "eligible": null,
+        "reason": "another tier or higher source ranks filled this slot"
+      }
+    },
+    "replica_apartment0_upper": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "d67c43052f8c88d3fd603744712b10b609aab090787efa375a1ce4f990088a54",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": true,
+        "reason": null,
+        "preflight_sha256": "913803c9cd7fbcf81eacdebfd73eef74aeb79905c64100a4c313422441b4640f",
+        "cold_preflight_sha256": "34449dbeceffec6ac825bb3131c2e8a5d4f701ef8347d3d48a03c3996176b30e"
+      },
+      "selected_tier": "compact_reserve",
+      "v2_execution_reserve": {
+        "eligible": null,
+        "reason": "another tier or higher source ranks filled this slot"
+      }
+    },
+    "replica_apartment2": {
+      "strict": {
+        "eligible": false,
+        "reason": "Native official release member still in transfer when four usable floors became available and the pre-policy roster was sealed. No geometry or method outcomes from this physical source entered the study.",
+        "preflight_sha256": "87600c8bdb8871893758c5e4829b4612875dc1925b660f1a1cbd1c722d04d898",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "Native official release member still in transfer when four usable floors became available and the pre-policy roster was sealed. No geometry or method outcomes from this physical source entered the study.",
+        "preflight_sha256": "87600c8bdb8871893758c5e4829b4612875dc1925b660f1a1cbd1c722d04d898",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "Native official release member still in transfer when four usable floors became available and the pre-policy roster was sealed. No geometry or method outcomes from this physical source entered the study.",
+        "preflight_sha256": "87600c8bdb8871893758c5e4829b4612875dc1925b660f1a1cbd1c722d04d898",
+        "cold_preflight_sha256": null
+      }
+    },
+    "replica_office_0": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "a41dde9bee8fc8c32312bf70a3b86e5fc3b9725ce9c960804fa503444b94d9a4",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "234b31c24ccba232f52d253a7ddba78cae585b7ea3f48344a550660f6c1339db",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": false,
+        "reason": "inherited_v2_exact_component_below_reserve_area",
+        "preflight_sha256": "4b40572f7c2ac4cc68f2c3aaec99ec6a011a9b3e93a968a2ad39e4a94e359cc9",
+        "cold_preflight_sha256": null
+      }
+    },
+    "gibson_rs": {
+      "strict": {
+        "eligible": false,
+        "reason": "main_component_or_multiple_room_requirement_failed",
+        "preflight_sha256": "644c360878d8e7705e6f50ea188b104eec08cebfb766bef129f9097198a6a078",
+        "cold_preflight_sha256": null
+      },
+      "compact_reserve": {
+        "eligible": false,
+        "reason": "exact_swept_component_below_compact_reserve_area",
+        "preflight_sha256": "82aff9669ff09a69c1aeb3f434e866862ccf47bc4cf5f6a26548d6985ab16170",
+        "cold_preflight_sha256": null
+      },
+      "v2_execution_reserve": {
+        "eligible": true,
+        "reason": null,
+        "preflight_sha256": "77ecb327d9c8e96b8a4f6ec7aeea7a6d170ab9fa71657823bcc46c8ef5d5fe6e",
+        "cold_preflight_sha256": "10adb957575035ef0f53b8e35c9c9fac641898e381beb6c5815f8536f8d1dcaa"
+      },
+      "selected_tier": "v2_execution_reserve"
+    }
+  },
+  "holdout_floor_count": 4,
+  "frozen_budget": 192,
+  "primary_paid_action_checkpoint": 96
+}
